@@ -1,6 +1,6 @@
 .gallery {
+  min-width: 50vw;
   display: grid;
-  gap: 1rem;
 
 
   grid-template-columns: repeat(2, 1fr);
@@ -14,12 +14,12 @@
   &:has(img:nth-child(20)) {
     grid-template-columns: repeat(10, 1fr);
   }
-}
 
-.gallery img {
-  width: 100%;
-  height: auto;
-  display: block;
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
 }
 
 body {
