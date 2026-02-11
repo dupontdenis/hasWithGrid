@@ -7,6 +7,7 @@ slider.addEventListener("input", (event) => {
   let newHTML = ``;
   for (let i = 0; i < event.target.value; i++) {
     value.textContent = event.target.value;
+    console.log(event.target.value);
     newHTML += `<img src="https://picsum.photos/300?${i + 1}" alt="Image ${i + 1}">`;
   }
   elements.innerHTML = newHTML;
